@@ -1,0 +1,773 @@
+body {
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    background: #f5f6fa;
+}
+
+/* Navbar: fixed at top, use flex (no floats) */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
+    padding: 12px 20px;
+    z-index: 1000;
+    background: transparent !important; /* fully transparent */
+  }
+  .navbar a {
+    display: inline-block;
+    color: #fff; /* white on image */
+    text-align: center;
+    padding: 8px 15px;
+    text-decoration: none;
+    font-size: 1.07rem;
+    font-weight: 700;
+    transition: background 0.2s, color 0.2s;
+    margin: 0 8px;
+}
+
+.navbar a.active,
+.navbar a:hover {
+    background-color: rgba(128, 0, 128, 0.9); /* purple */
+    color: #fff; /* Keep text white */
+    border-radius: 50px;
+    transition: all 0.25s ease-out;
+}
+
+.navbar .icon {
+    display: none;
+    color: #fff;
+    font-size: 1.8rem;
+    padding: 8px 12px;
+    cursor: pointer;
+    background: none;
+    border: none;
+}
+/* Page styling and full-viewport hero background */
+.hero {
+    position: relative;
+    min-height: 100vh;              /* full viewport height */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 80px 20px 40px;       /* top padding to avoid content under fixed navbar */
+    background-image: url('https://i.pinimg.com/1200x/48/c7/45/48c745e113793b266f060189f60d3f4e.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;        /* ensures the image fills area */
+    background-position: center;
+    image-rendering: optimizeQuality;
+    color: #fff;                    /* ensure readable text on image */
+}
+h1 {
+    font-size: 3rem;
+    color: #fff;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+footer {
+    background: rgb(40, 40, 40);
+    color: #fff;
+    padding: 22px 0;
+    text-align: center;
+    font-weight: 500;
+    margin: 0;
+    position: relative;
+    z-index: 10; /* Ensure footer stays above background */
+    margin-top: auto; /* Push footer to bottom */
+}
+.about-body .navbar{
+    position: static !important; /* navbar scrolls with page on about page */
+    background: rgba(255, 255, 255, 0.8) !important; /* light background for readability */
+    box-shadow: 0 2px 4px purple; /* subtle shadow */
+}
+/* About page specific styling - purple text */
+.about-body .navbar a {
+    color: purple !important; /* purple navbar links on about page */
+}
+
+.about-body .navbar a.active,
+.about-body .navbar a:hover {
+    background-color: rgba(128, 0, 128, 0.9); /* keep purple background */
+    color: white !important; /* black text on purple background */
+}
+.portofolio-body .navbar{
+    position: static !important; /* navbar scrolls with page on about page */
+    background: rgba(255, 255, 255, 0.8) !important; /* light background for readability */
+    box-shadow: 0 2px 4px purple; /* subtle shadow */
+}
+/* About page specific styling - purple text */
+.portofolio-body .navbar a {
+    color: purple !important; /* purple navbar links on about page */
+}
+@media (max-width: 767px){
+    .about-body .col-md-4 {
+    overflow: hidden;
+    }
+}
+
+/* Add space between journey image and text */
+.about-body .col-md-8.order-1.order-md-2 {
+    padding-left: 5rem;
+}
+
+/* Responsive spacing adjustment */
+@media (max-width: 768px) {
+    .about-body .col-md-8.order-1.order-md-2 {
+        padding-left: 1rem;
+        margin-top: 1.5rem;
+    }
+}
+
+
+.about-body img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-top: 20px;
+    box-shadow: 0 5px 15px rgba(67, 0, 160, 0.519);
+    animation: bounce 2s infinite cubic-bezier(0.28,0.84, 0.42, 1);
+}
+.about-body h2 {
+    margin-top: 0;
+    font-weight: 700;
+    font-size: 2rem;
+    color: purple;
+    text-align: left !important;
+}
+.about-body span {
+    color: rgb(0, 0, 0);
+    font-weight: 700;
+    font-size: 2.5rem;
+}
+@keyframes bounce {
+    0%   { transform: translateY(0); }
+    30%  { transform: translateY(-50px); } /* move up */
+    50%  { transform: translateY(0); }     /* back down */
+    70%  { transform: translateY(-10px); } /* smaller bounce */
+    100% { transform: translateY(0); }
+}
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 0.8s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+  animation: fadeInUp 1s ease forwards;
+}
+/* Footer base */
+.footer {
+  background-color: #212529; /* dark */
+  color: #f8f9fa;
+}
+
+/* Links */
+.footer a {
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+.footer a:hover {
+  color: #0d6efd; /* bootstrap primary */
+}
+
+/* Progress bars - size, rounding, background */
+.footer .progress {
+  height: 20px;
+  background-color: rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 1rem; /* keep spacing consistent */
+}
+
+/* Progress bar text + transition */
+.footer .progress-bar {
+  font-weight: 600;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: 0.5rem;
+  transition: width 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Width helper classes (no inline style needed) */
+.w-90 { width: 90% !important; }
+.w-85 { width: 85% !important; }
+.w-80 { width: 80% !important; }
+.w-75 { width: 75% !important; }
+.w-70 { width: 70% !important; }
+
+/* Responsive tweaks */
+@media (max-width: 576px) {
+  .footer .progress { height: 14px; }
+  .footer .progress-bar { font-size: 0.85rem; padding-right: 0.35rem; }
+}
+.col-md-6 h4{
+    color: purple;
+    font-weight: 700;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+    
+}
+.contact-body .navbar{
+    position: static !important; /* navbar scrolls with page on about page */
+    background: rgba(255, 255, 255, 0.8) !important; /* light background for readability */
+    box-shadow: 0 2px 4px purple; /* subtle shadow */
+}
+
+/* Fix responsive menu for contact page */
+@media screen and (max-width: 650px) {
+     /* Hide all navigation links except the hamburger icon */
+            .navbar a:not(.icon) { 
+                display: none; 
+            }
+            
+            /* Show the hamburger icon */
+            .navbar .icon { 
+                display: block; 
+            }
+            
+            /* When responsive class is added */
+            .navbar.responsive { 
+                flex-direction: column; 
+                align-items: center;
+                justify-content: flex-start;
+                padding: 8px 12px; 
+                background: rgba(0, 0, 0, 0.9) !important;
+                position: absolute;
+                width: 100vw;
+                height: 100vh;
+                z-index: 9999;
+            }
+            
+            /* Show navigation links when menu is open, but NOT the home link */
+            .navbar.responsive a:not(.icon):not(.home-link) { 
+                display: block !important; 
+                width: 100%; 
+                padding: 15px 20px; 
+                text-align: left;
+                margin: 5px 0;
+                font-size: 1.2rem;
+            }
+            
+            /* Explicitly keep home link hidden even when responsive menu is open */
+            .navbar.responsive .home-link { 
+                display: none !important; 
+            }
+            
+            /* Position the hamburger icon */
+            .navbar.responsive .icon { 
+                position: absolute;
+                bottom: 30px;          /* distance from bottom */
+                left: 50%;             /* move to center */
+                transform: translateX(-50%); /* adjust to exact center */
+                font-size: 2rem;
+            }
+        }
+    .contact-body .navbar.responsive {
+        position: fixed !important; /* Override static positioning for mobile menu */
+        top: 0;
+        left: 0;
+        background: rgb(0, 0, 0) !important; /* Solid black background */
+    }
+
+    .contact-body .navbar.responsive a {
+        color: white !important; /* White text on black background */
+    }
+
+    .contact-body .navbar.responsive .icon {
+        color: white !important; /* White X icon */
+    }
+    .cv-body .navbar.responsive {
+        position: fixed !important; /* Override static positioning for mobile menu */
+        top: 0;
+        left: 0;
+        background: rgb(0, 0, 0) !important; /* Solid black background */
+    }
+
+    .cv-body .navbar.responsive a {
+        color: white !important; /* White text on black background */
+    }
+
+    .cv-body .navbar.responsive .icon {
+        color: white !important; /* White X icon */
+    }
+    .about-body .navbar.responsive {
+        position: fixed !important; /* Override static positioning for mobile menu */
+        top: 0;
+        left: 0;
+        background: rgb(0, 0, 0) !important; /* Solid black background */
+    }
+
+    .about-body .navbar.responsive a {
+        color: white !important; /* White text on black background */
+    }
+
+    .about-body .navbar.responsive .icon {
+        color: white !important; /* White X icon */
+    }
+    .portofolio-body .navbar.responsive {
+        position: fixed !important; /* Override static positioning for mobile menu */
+        top: 0;
+        left: 0;
+        background: rgb(0, 0, 0) !important; /* Solid black background */
+    }
+
+    .portofolio-body .navbar.responsive a {
+        color: white !important; /* White text on black background */
+    }
+
+    .portofolio-body .navbar.responsive .icon {
+        color: white !important; /* White X icon */
+    }
+.portofolio-body .navbar a.active,
+.portofolio-body .navbar a:hover {
+    background-color: rgba(128, 0, 128, 0.9); /* keep purple background */
+    color: white !important; /* white text on purple background */
+}
+/* About page specific styling - purple text */
+.contact-body .navbar a {
+    color: purple !important; /* purple navbar links on about page */
+}
+
+.contact-body .navbar a.active,
+.contact-body .navbar a:hover {
+    background-color: rgba(128, 0, 128, 0.9); /* keep purple background */
+    color: white !important; /* white text on purple background */
+}
+.cv-body .navbar a {
+    color: purple !important; /* purple navbar links on about page */
+}
+
+.cv-body .navbar a.active,
+.cv-body .navbar a:hover {
+    background-color: rgba(128, 0, 128, 0.9); /* keep purple background */
+    color: white !important; /* white text on purple background */
+}
+.cv-body .navbar{
+    position: static !important; /* navbar scrolls with page on about page */
+    background: rgba(255, 255, 255, 0.8) !important; /* light background for readability */
+    box-shadow: 0 2px 4px purple; /* subtle shadow */
+}
+/* Custom Purple Button */
+.btn-purple {
+  color: white;
+  background-color: purple;   /* Bootstrap’s purple shade */
+  border-color: purple;
+  font-weight: 600;
+  transition: 0.3s ease;
+  border-radius: 8px; /* smoother look */
+  padding: 10px 20px;
+}
+
+.btn-purple:hover {
+  background-color: white;   /* Darker on hover */
+  border-color: purple;
+  transform: translateY(-2px); /* slight lift effect */
+  box-shadow: 0 4px 10px rgba(111, 66, 193, 0.4);
+}
+/* Custom Reset Button - Purple Theme */
+.btn-bih {
+  color: white;               /* Purple text */
+  background-color: transparent; 
+  border: 2px solid #6f42c1;    /* Purple border */
+  font-weight: 600;
+  padding: 10px 20px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.btn-bih:hover {
+  color: #fff;                  /* White text on hover */
+  background-color: #6f42c1;    /* Purple background */
+  box-shadow: 0 4px 10px rgba(111, 66, 193, 0.4);
+  transform: translateY(-2px);  /* Subtle lift effect */
+  box-shadow: purple 0 0 10px rgba(111, 66, 193, 0.4);
+}
+
+/* Contact page background */
+.contact-body {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Background container - stops before footer */
+.contact-body::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: calc(100% - 66px); /* Stops right before footer (footer height + padding) */
+    background-image: url('https://i.pinimg.com/1200x/48/c7/45/48c745e113793b266f060189f60d3f4e.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    z-index: -1;
+}
+
+/* Mobile adjustments for background */
+@media screen and (max-width: 768px) {
+    .contact-body::before {
+        height: calc(100% - 66px); /* Same on mobile */
+        background-attachment: scroll; /* Better performance on mobile */
+    }
+}
+
+/* Blur background for contact form */
+.blur-bg {
+    background: rgba(255, 255, 255, 0.15);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+}
+
+/* Style the form elements for better contrast */
+.blur-bg h2 {
+    color: white;
+    font-weight: 700;
+    text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.8);
+}
+
+.blur-bg .form-label {
+    color: white;
+    font-weight: 600;
+}
+
+.blur-bg .form-control {
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Social Media Sidebar */
+.social-sidebar {
+    position: fixed;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    z-index: 1000;
+}
+
+.social-link {
+    width: 50px;
+    height: 50px;
+    background: rgba(255, 255, 255, 0.2);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 20px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.social-link:hover {
+    background: rgba(128, 0, 128, 0.8);
+    color: white;
+    transform: scale(1.1);
+    box-shadow: 0 6px 20px rgba(128, 0, 128, 0.4);
+}
+
+.social-link i {
+    transition: transform 0.3s ease;
+}
+
+.social-link:hover i {
+    transform: scale(1.2);
+}
+
+
+/* Mobile social media icons - horizontal layout */
+@media screen and (max-width: 768px) {
+    .social-sidebar.d-flex.d-md-none {
+        position: static !important;
+        flex-direction: row !important;
+        justify-content: center !important;
+        align-items: center !important;
+        gap: 20px !important;
+        margin-top: 20px;
+        margin-bottom: 0px;
+        transform: none;
+        right: auto;
+        top: auto;
+        display: flex !important;
+    }
+
+    .social-sidebar.d-flex.d-md-none .social-link {
+        width: 45px;
+        height: 45px;
+        font-size: 18px;
+        flex-shrink: 0;
+    }
+}
+
+/* CV PAGE STYLE */
+.cv-card {
+  background: linear-gradient(145deg, #1a1a2e 0%, #16213e 50%, #1a1a2e 100%);
+  border-radius: 15px;
+  box-shadow: 0 15px 35px rgba(128, 0, 128, 0.3);
+  overflow: hidden;
+  border: 1px solid rgba(128, 0, 128, 0.2);
+}
+
+/* Left photo section */
+.photo-section {
+  background-image: url('bir.jpg');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  min-height: 500px;
+}
+.name-box {
+  position: static;
+  bottom: 30px;
+  left: 30px;
+  color: #fff;
+}
+
+
+.name-box h2 {
+  font-weight: 800;
+  font-size: 1.8rem;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.role {
+  color: #e6e6fa;
+  font-weight: 600;
+  font-size: 1.1rem;
+  margin-bottom: 15px;
+}
+
+/* Resume title */
+.resume-title {
+  font-size: 3rem;
+  font-weight: 800;
+  color: #fff;
+  background: linear-gradient(135deg, #fff 0%, #e6e6fa 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 15px;
+}
+
+.sub-info {
+  color: #c19bf0;
+  font-weight: 600;
+  font-size: 1rem;
+  margin-bottom: 20px;
+}
+
+.cv-description {
+  color: #e6e6e6;
+  line-height: 1.7;
+  font-size: 1rem;
+}
+
+/* Section titles */
+.section-title {
+  color: #c19bf0;
+  font-weight: 700;
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  border-bottom: 2px solid rgba(128, 0, 128, 0.3);
+  padding-bottom: 8px;
+}
+
+/* Skill bars */
+.skill-label {
+  color: #e6e6e6;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.skill-bar {
+  background: rgba(255,255,255,0.1);
+  border-radius: 25px;
+  overflow: hidden;
+  height: 10px;
+  box-shadow: inset 0 2px 4px rgba(0,0,0,0.3);
+}
+
+.skill-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #9370db 0%, #8a2be2 50%, #4b0082 100%);
+  border-radius: 25px;
+  position: relative;
+  transition: width 0.8s ease-in-out;
+}
+
+.skill-fill::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(90deg, transparent 0%, rgba(255,255,255,0.3) 50%, transparent 100%);
+  border-radius: 25px;
+}
+
+/* Specific widths */
+.skill-90 { width: 90%; }
+.skill-85 { width: 85%; }
+.skill-80 { width: 80%; }
+.skill-75 { width: 75%; }
+.skill-70 { width: 70%; }
+
+/* Education styles */
+.education-title {
+  color: #fff;
+  font-weight: 600;
+  font-size: 1.2rem;
+}
+
+.education-date {
+  color: #c19bf0;
+  font-weight: 500;
+}
+
+.education-item {
+  padding: 15px 0;
+  border-left: 3px solid rgba(128, 0, 128, 0.5);
+  padding-left: 20px;
+  margin-left: 10px;
+  position: relative;
+}
+
+.education-item::before {
+  content: '';
+  position: absolute;
+  left: -8px;
+  top: 20px;
+  width: 12px;
+  height: 12px;
+  background: linear-gradient(135deg, #9370db, #4b0082);
+  border-radius: 50%;
+  border: 2px solid #1a1a2e;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .photo-section {
+    min-height: 350px;
+  }
+
+  .resume-title {
+    font-size: 2.2rem;
+  }
+
+  .name-box h2 {
+    font-size: 1.5rem;
+  }
+
+  .cv-card {
+    margin: 10px;
+  }
+}
+.col-md-6 p{
+  color: white;
+}
+
+/* iPad responsive */
+@media (min-width: 768px) and (max-width: 1024px) {
+  .photo-section {
+    min-height: 450px;
+  }
+
+  .resume-title {
+    font-size: 2.8rem;
+  }
+
+  .cv-description {
+    font-size: 1.1rem;
+  }
+
+  .section-title {
+    font-size: 1.6rem;
+  }
+}
+
+/*---Portofolio style--*/
+
+.portofolio-body h3{
+  color: purple;
+  text-align: center;
+  font-weight: bolder;
+  margin: 75px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.portofolio-body span{
+  color: #000000;
+
+}
+.text-purple {
+    color: purple; /* Bootstrap purple */
+  }
+  .testimonial-card {
+    background-color:black;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  .testimonial-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 20px 10px 20px purple;
+  }
+  .border-purple {
+    border-color: purple !important;
+  }
+.col-lg-4 img{
+  width: 100px;
+  height: auto;
+}
+.fst-italic {
+  color: white;
+}
+.card{
+  width: 18rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  
+}
+.card:hover {
+  transform: scale(1.05); /* Pop up effect */
+  box-shadow: 0 12px 24px purple; /* Shadow when hovering */
+  z-index: 10; /* Makes sure it stays above others */
+  transform: translateY(-10px) scale(1.05);
+}
+
+.card-body{
+  box-shadow: 0px 4px 4px purple;
+  background-color: rgb(255, 255, 255);
+}

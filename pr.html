@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Culinary Crafts - Culinary Adventure</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css"/>
+  <link href="https://fonts.googleapis.com/css?family=Poppins:400,600&display=swap" rel="stylesheet">
+</head>
+<body class="bg-gray-50 font-poppins">
+  <!-- Navbar -->
+  <nav class="fixed w-full z-50 bg-white shadow-lg">
+    <div class="container mx-auto flex items-center justify-between py-4 px-4 lg:px-12">
+      <img src="https://i.pinimg.com/1200x/4d/ba/7c/4dba7c67cd39d5816d9dd68d4cc9216f.jpg" alt="Logo" class="h-10">
+      <ul class="hidden md:flex gap-8 text-lg font-semibold">
+        <li><a href="#home" class="text-green-600">Home</a></li>
+        <li><a href="#featured" class="hover:text-green-500 transition">Menus</a></li>
+        <li><a href="#chefs" class="hover:text-green-500 transition">Chef</a></li>
+        <li><a href="#about" class="hover:text-green-500 transition">About</a></li>
+      </ul>
+      <button class="bg-green-500 text-white px-5 py-2 rounded-full font-semibold shadow hover:bg-green-600 transition">Book Table</button>
+    </div>
+  </nav>
+  
+  <!-- Hero Section -->
+  <header id="home" class="relative w-full min-h-[600px] flex items-center justify-center bg-gradient-to-br from-green-100 to-green-400 pt-28 pb-8">
+    <div class="container mx-auto flex flex-col-reverse lg:flex-row items-center gap-12 px-4">
+      <div class="flex-1">
+        <h1 class="text-4xl lg:text-6xl font-extrabold mb-6">
+          <span class="block text-gray-800">Embark on a</span>
+          <span class="block text-green-600">Culinary Adventure.</span>
+        </h1>
+        <p class="text-xl text-gray-700 mb-8">
+          Discover, cook, and enjoy delicious recipes from around the world.
+        </p>
+        <a href="#featured" class="inline-block bg-green-600 text-white px-7 py-3 rounded-full shadow-lg hover:bg-green-700 transition font-bold text-lg">Explore Recipes</a>
+      </div>
+      <div class="flex-1 flex justify-center items-center">
+        <div class="flex gap-4">
+          <img src="https://i.pinimg.com/736x/62/db/f0/62dbf0712383f44e740c2ae2e078deb4.jpg" alt="" class="rounded-full w-28 h-28 object-cover shadow-xl hover:scale-110 transform transition">
+          <img src="https://i.pinimg.com/1200x/3c/a9/9a/3ca99a55d718100b7dc154093d704410.jpg" alt="" class="rounded-full w-28 h-28 object-cover shadow-xl hover:scale-110 transform transition">
+          <img src="https://i.pinimg.com/736x/7a/cb/c6/7acbc6035ba985f3f46fe4a4f1455767.jpg" alt="" class="rounded-full w-28 h-28 object-cover shadow-xl hover:scale-110 transform transition">
+          <img src="https://i.pinimg.com/736x/75/2d/56/752d567eb8614020b1db4f444830eae1.jpg" alt="" class="rounded-full w-28 h-28 object-cover shadow-xl hover:scale-110 transform transition">
+        </div>
+      </div>
+    </div>
+  </header>
+  
+  <!-- Featured Meals Grid -->
+  <section id="featured" class="container mx-auto py-20 px-4">
+    <h2 class="text-3xl font-bold text-center mb-14">
+      <span class="text-gray-900">Featured</span>
+      <span class="text-green-600 ml-2">Meals</span>
+    </h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+      <!-- Example featured meal card -->
+      <div class="group bg-white rounded-3xl shadow-lg overflow-hidden p-7 text-center hover:bg-green-50 transition">
+        <img src="https://i.pinimg.com/1200x/47/74/1b/47741b56857b9d0baa0574ec1626e933.jpg" alt="Healthy Meals" class="w-16 mx-auto h-16 mb-4 drop-shadow-sm group-hover:scale-110 transition">
+        <h3 class="text-xl font-semibold mb-2">Healthy Meals</h3>
+        <div class="flex items-center justify-center gap-4 mb-2">
+          <span class="text-green-600 font-bold">$12.99</span>
+          <span class="inline-flex items-center text-yellow-500"><i class="uil uil-star"></i> 4.8</span>
+        </div>
+        <p class="text-gray-600">Fresh, balanced dishes packed with nutrients.</p>
+      </div>
+      <div class="group bg-white rounded-3xl shadow-lg overflow-hidden p-7 text-center hover:bg-green-50 transition">
+        <img src="https://i.pinimg.com/1200x/46/f4/72/46f472ba17f8e8e1a0e9b21661623f80.jpg" alt="Fijian Food" class="w-16 mx-auto h-16 mb-4 drop-shadow-sm group-hover:scale-110 transition">
+        <h3 class="text-xl font-semibold mb-2">Fijian Food</h3>
+        <div class="flex items-center justify-center gap-4 mb-2">
+          <span class="text-green-600 font-bold">$10.99</span>
+          <span class="inline-flex items-center text-yellow-500"><i class="uil uil-star"></i> 4.8</span>
+        </div>
+        <p class="text-gray-600">Fresh, zesty, creamy, tropical.</p>
+      </div>
+      <div class="group bg-white rounded-3xl shadow-lg overflow-hidden p-7 text-center hover:bg-green-50 transition">
+        <img src="https://i.pinimg.com/1200x/7f/73/89/7f73892633e7ce0aec961251bca3831b.jpg" alt="Malagasy Food" class="w-16 mx-auto h-16 mb-4 drop-shadow-sm group-hover:scale-110 transition">
+        <h3 class="text-xl font-semibold mb-2">Malagasy Food</h3>
+        <div class="flex items-center justify-center gap-4 mb-2">
+          <span class="text-green-600 font-bold">$9.99</span>
+          <span class="inline-flex items-center text-yellow-500"><i class="uil uil-star"></i> 5.0</span>
+        </div>
+        <p class="text-gray-600">Savory, rich, coastal, traditional.</p>
+      </div>
+      <div class="group bg-white rounded-3xl shadow-lg overflow-hidden p-7 text-center hover:bg-green-50 transition">
+        <img src="https://i.pinimg.com/1200x/6a/9e/36/6a9e36eef8e710c78d13952e3809e1ac.jpg" alt="Indian Food" class="w-16 mx-auto h-16 mb-4 drop-shadow-sm group-hover:scale-110 transition">
+        <h3 class="text-xl font-semibold mb-2">Indian Food</h3>
+        <div class="flex items-center justify-center gap-4 mb-2">
+          <span class="text-green-600 font-bold">$10.99</span>
+          <span class="inline-flex items-center text-yellow-500"><i class="uil uil-star"></i> 4.9</span>
+        </div>
+        <p class="text-gray-600">Spicy, flavorful, diverse, aromatic.</p>
+      </div>
+      <!-- Repeat for each meal category (Quick & Easy, Desserts, Vegan, etc.) -->
+    </div>
+  </section>
+  
+  <!-- Chef Showcase -->
+  <section id="chefs" class="container mx-auto py-20 px-4">
+    <h2 class="text-3xl font-bold mb-14 text-center">
+      <span class="text-gray-900">Meet Our</span>
+      <span class="text-green-600 ml-2">Chefs</span>
+    </h2>
+    <div class="flex flex-wrap justify-center gap-8">
+      <div class="bg-white rounded-2xl shadow-lg px-8 py-9 flex flex-col items-center hover:bg-green-50 transition">
+        <img src="https://i.pinimg.com/736x/89/e5/1f/89e51f7c4957d92ad88b4ae60201cf8a.jpg" alt="Chef Anna" class="w-24 h-24 rounded-full object-cover mb-4 border-4 border-green-200 shadow-lg">
+        <span class="font-bold text-lg mb-1">Chef Anna</span>
+        <small class="text-gray-500">French Cuisine</small>
+      </div>
+      <div class="bg-white rounded-2xl shadow-lg px-8 py-9 flex flex-col items-center hover:bg-green-50 transition">
+        <img src="https://i.pinimg.com/1200x/81/3c/df/813cdfa49713d7f07ca4c69859f62c00.jpg" alt="Chef Ben" class="w-24 h-24 rounded-full object-cover mb-4 border-4 border-green-200 shadow-lg">
+        <span class="font-bold text-lg mb-1">Chef Ben</span>
+        <small class="text-gray-500">Asian Fusion</small>
+      </div>
+      <div class="bg-white rounded-2xl shadow-lg px-8 py-9 flex flex-col items-center hover:bg-green-50 transition">
+        <img src="https://i.pinimg.com/736x/c3/72/a2/c372a2724fa14f48ee1283e8571b5664.jpg" alt="Chef Lila" class="w-24 h-24 rounded-full object-cover mb-4 border-4 border-green-200 shadow-lg">
+        <span class="font-bold text-lg mb-1">Chef Lila</span>
+        <small class="text-gray-500">Healthy Meals</small>
+      </div>
+      <div class="bg-white rounded-2xl shadow-lg px-8 py-9 flex flex-col items-center hover:bg-green-50 transition">
+        <img src="https://i.pinimg.com/736x/19/2f/55/192f554dee084df6f34a42be522a5e87.jpg" alt="Chef Marco" class="w-24 h-24 rounded-full object-cover mb-4 border-4 border-green-200 shadow-lg">
+        <span class="font-bold text-lg mb-1">Chef Marco</span>
+        <small class="text-gray-500">Italian Classics</small>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Testimonials Section -->
+  <section class="container mx-auto py-20 px-4">
+    <h2 class="text-2xl font-bold text-center mb-10">What Our Users Say</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+      <div class="bg-white rounded-xl shadow p-8 text-center">
+        <p class="italic mb-4">"Culinary Crafts changed the way I cook at home—recipes are easy and delicious!"</p>
+        <span class="font-bold text-green-600">– Jamie W.</span>
+      </div>
+      <div class="bg-white rounded-xl shadow p-8 text-center">
+        <p class="italic mb-4">"Love the variety and the chefs' expert tips. A must for food lovers."</p>
+        <span class="font-bold text-green-600">– Priya N.</span>
+      </div>
+      <div class="bg-white rounded-xl shadow p-8 text-center">
+        <p class="italic mb-4">"Every meal looks as good as it tastes. Highly recommended for beginners!"</p>
+        <span class="font-bold text-green-600">– Daniel S.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="container mx-auto py-20 px-4">
+    <div class="flex flex-col lg:flex-row gap-12 items-center">
+      <div class="flex-1 pr-0 lg:pr-8">
+        <h2 class="text-3xl font-bold mb-7">
+          <span class="text-gray-900">About</span>
+          <span class="text-green-600 ml-2">Culinary Crafts</span>
+        </h2>
+        <p class="text-lg text-gray-700 mb-5"><strong>Culinary Crafts</strong> is your passport to a world of flavor. Inspiration, confidence, and joy—discover, cook, and share recipes from every corner of the globe, guided by expert chefs and a passionate community.</p>
+        <ul class="space-y-3 text-gray-600 mb-7">
+          <li class="flex items-center gap-3"><i class="uil uil-smile text-green-600 text-xl"></i> Passion for Food: Food brings people together.</li>
+          <li class="flex items-center gap-3"><i class="uil uil-globe text-green-600 text-xl"></i> Global Inspiration: Authentic and fusion from everywhere.</li>
+          <li class="flex items-center gap-3"><i class="uil uil-heart text-green-600 text-xl"></i> Community: Share creations, connect with foodies.</li>
+          <li class="flex items-center gap-3"><i class="uil uil-lightbulb-alt text-green-600 text-xl"></i> Learning: Chef secrets and step-by-step guides.</li>
+        </ul>
+      </div>
+      <div class="flex-1 grid grid-cols-2 gap-6">
+        <img src="https://i.pinimg.com/736x/f6/ec/8d/f6ec8d54137cff8900d27a8322984b8d.jpg" alt="Cooking Together" class="rounded-lg shadow-xl w-full h-40 object-cover">
+        <img src="https://tse2.mm.bing.net/th/id/OIP.86W-4uCuvDGucyCFEEQTwQHaEJ?pid=Api&h=220&P=0" alt="World Cuisine" class="rounded-lg shadow-xl w-full h-40 object-cover">
+      </div>
+    </div>
+    <div class="mt-14">
+      <h3 class="text-xl font-semibold mb-6">Meet Our Team</h3>
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-8">
+        <div class="flex flex-col items-center">
+          <img src="https://i.pinimg.com/736x/89/e5/1f/89e51f7c4957d92ad88b4ae60201cf8a.jpg" alt="Chef Anna" class="w-20 h-20 rounded-full object-cover mb-2 border-2 border-green-500 shadow">
+          <span class="font-bold">Chef Anna</span>
+          <small class="text-gray-600">French Cuisine</small>
+        </div>
+        <div class="flex flex-col items-center">
+          <img src="https://i.pinimg.com/1200x/81/3c/df/813cdfa49713d7f07ca4c69859f62c00.jpg" alt="Chef Ben" class="w-20 h-20 rounded-full object-cover mb-2 border-2 border-green-500 shadow">
+          <span class="font-bold">Chef Ben</span>
+          <small class="text-gray-600">Asian Fusion</small>
+        </div>
+        <div class="flex flex-col items-center">
+          <img src="https://i.pinimg.com/736x/c3/72/a2/c372a2724fa14f48ee1283e8571b5664.jpg" alt="Chef Lila" class="w-20 h-20 rounded-full object-cover mb-2 border-2 border-green-500 shadow">
+          <span class="font-bold">Chef Lila</span>
+          <small class="text-gray-600">Healthy Meals</small>
+        </div>
+        <div class="flex flex-col items-center">
+          <img src="https://i.pinimg.com/736x/19/2f/55/192f554dee084df6f34a42be522a5e87.jpg" alt="Chef Marco" class="w-20 h-20 rounded-full object-cover mb-2 border-2 border-green-500 shadow">
+          <span class="font-bold">Chef Marco</span>
+          <small class="text-gray-600">Italian Classics</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white text-center py-6">
+    <p class="text-lg">&copy; 2025 Culinary Crafts. All rights reserved.</p>
+  </footer>
+</body>
+</html>

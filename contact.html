@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>Big Bur</title>
+    <link rel="icon" type="image/png" href="j.png">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="contact-body">
+    <div class="navbar" id="topNavbar">
+        <a href="index.html">Home</a>
+        <a href="contact.html" class="active">Contact</a>
+        <a href="portofolio.html">Portfolio</a>
+        <a href="cv.html">CV</a>
+        <a href="about.html">About</a>
+        <a href="javascript:void(0);" class="icon" onclick="toggleNavbar()" id="menuIcon">&#9776;</a>
+    </div>
+    <div class="container mt-5 pt-5">
+  <div class="row justify-content-center">
+    <div class="col-md-8 col-12 position-relative">
+
+      <!-- Social Media Icons - Right Side -->
+      <div class="social-sidebar d-none d-md-flex">
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=antsanotiavinaantsa@gmail.com&su=" class="social-link" title="Email">
+          <i class="fas fa-envelope"></i>
+        </a>
+        <a href="https://instagram.com/_.antsa19._" target="_blank" rel="noopener" class="social-link" title="Instagram">
+          <i class="fab fa-instagram"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/antsa-notiavina-b4a167308/" target="_blank" rel="noopener" class="social-link" title="LinkedIn">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+      </div>
+
+      <!-- Blur background wrapper -->
+        <div class="blur-bg p-4 rounded shadow-lg">
+
+            <h2 class="mb-4 text-center">Get in Touch</h2>
+            <form class="px-4 py-3">
+                <div class="mb-3">
+                    <label for="name" class="form-label">Name</label>
+                    <input type="text" class="form-control" id="name" placeholder="Your Name" required>
+                </div>
+                <div class="mb-3">
+                    <label for="email" class="form-label">Email</label>
+                    <input type="email" class="form-control" id="email" placeholder="Your Email" required>
+                </div>
+                <div class="mb-3">
+                    <label for="email" class="form-label">Rendezvous</label>
+                    <input type="date" class="form-control" id="date" placeholder="Rebdezvous-time" required>
+                </div>
+                <div class="mb-3">
+                    <label for="email" class="form-label">Time</label>
+                    <input type="time" class="form-control" id="time" placeholder="Time" required>
+                </div>
+                <div class="mb-3">
+                    <label for="message" class="form-label">Message</label>
+                    <textarea class="form-control" id="message" rows="5" placeholder="Your Message" required></textarea>
+                </div>
+                <div class="d-flex justify-content-between">
+                    <input type="submit" class="btn btn-purple" value="Send">
+                    <input type="reset" class="btn btn-bih" value="Reset">
+                </div>
+            </form>
+
+            <!-- Mobile Social Media Icons -->
+            <div class="social-sidebar d-flex d-md-none">
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=antsanotiavinaantsa@gmail.com&su=" class="social-link" title="Email">
+                    <i class="fas fa-envelope"></i>
+                </a>
+                <a href="https://instagram.com/_.antsa19._" target="_blank" rel="noopener" class="social-link" title="Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/antsa-notiavina-b4a167308/" target="_blank" rel="noopener" class="social-link" title="LinkedIn">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+            </div>
+        </div>
+      <!-- End blur background wrapper -->
+
+    </div>
+  </div>
+</div>
+<footer>
+    &copy; 2025 By Big Bur. God Bless You All.
+    <br>
+Tel: +62 171-1123-4565 | Email: antsanotiavinaantsa@gmail.com | Location: Madagascar
+
+  </footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha256-ew8UiV1pJH/YjpOEBInP1HxVvT/SfrCmwSoUzF9JIgc=" crossorigin="anonymous"></script>
+<script>
+    function toggleNavbar() {
+    var x = document.getElementById("topNavbar");
+    var icon = document.getElementById("menuIcon");
+
+    if (x.className === "navbar") {
+        x.className += " responsive";
+        icon.innerHTML = "&times;"; // ✖ X symbol
+    } else {
+        x.className = "navbar";
+        icon.innerHTML = "&#9776;"; // ☰ hamburger
+    }
+}
+
+</script>
+</body>
+</html>
